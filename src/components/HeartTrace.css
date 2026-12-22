@@ -1,0 +1,38 @@
+.trace {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.trace-value {
+  margin: 4px 0 0;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #d3143a;
+}
+
+.trace-value span {
+  font-size: 18px;
+  font-weight: 500;
+  color: #555;
+}
+
+.trace svg {
+  width: 100%;
+  min-height: 0;
+  flex: 1;
+}
+
+.trace path {
+  fill: none;
+  stroke: #d3143a;
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+.trace-note {
+  margin: 0;
+  font-size: 13px;
+  color: #666;
+}
