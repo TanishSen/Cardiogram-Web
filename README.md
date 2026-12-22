@@ -8,7 +8,7 @@ The readings are samples, not real patients. The monitor used to write to a host
 
 ## Run it
 
-You need Node 20.19 or newer.
+You need Node 20 or newer.
 
 ```bash
 npm install
